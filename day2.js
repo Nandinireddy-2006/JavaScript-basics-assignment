@@ -7,7 +7,7 @@ console.log("5" == 5); //output: true
 console.log("5" === 5); //output: false
 console.log(null == 0); //output: false
 console.log(undefined == null); //output: true
-//Explanation:
+//Explanation: 
 // ""9" > "100"" – Both are strings, so JavaScript compares them lexicographically. ""9"" comes after ""1"", so the result is true.
 // "9 > "100"" – JavaScript converts the string into a number. 9 is not greater than 100, so false.
 // ""5" == 5" – Loose equality converts the string into a number, so true.
