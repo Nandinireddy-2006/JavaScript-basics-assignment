@@ -36,22 +36,18 @@ console.log("First name is: "+firstName);
 console.log("Last name is: "+lastName);
 
 //question 4
-//let 123name = "Ravi"; //Invalid:variable name cannot start with a number
-//let $amount =2000; //Valid:variable name can start with a dollar sign
-//let var ="keyword"; //Invalid:variable name cannot be a reserved keyword
-//let is-Eligible = true; //Invalid:variable name cannot contain hyphens
-//let homeTown ="Chennai"; //Valid:variable name can contain letters and underscores
+let 123name = "Ravi"; //Invalid:variable name cannot start with a number
+let $amount =2000; //Valid:variable name can start with a dollar sign
+let var ="keyword"; //Invalid:variable name cannot be a reserved keyword
+let is-Eligible = true; //Invalid:variable name cannot contain hyphens
+let homeTown ="Chennai"; //Valid:variable name can contain letters and underscores
 
 //question 5
-//A. let 1name = "Ravi";
-//B. let full-name = "Ravi";
-//C. let fullName = "Ravi";
-//D. let var = "Ravi";
 //Answer: C.let fullName = "Ravi";
 //Reason:A variable name cannot start with a number, contain a hyphen, or use a reserved keyword.
 
 //question 6
-//let city = Hyderabad;
+let city = Hyderabad;
 //Answer-B: variable name must be enclosed in quotes if it is a string value. 
 // The correct syntax is: let city = "Hyderabad";
 
@@ -64,28 +60,22 @@ console.log("Last name is: "+lastName);
 //Reason:an object stores avlues in key-value pairs,String values must be written inside quotes
 
 //question 9: What will this code do?
-//let firstName = "Arjun";
-//let lastName = "Reddy";
 //Answer-C: Stores two string values
 //Reason: the variables store the names Arjun and Reddy as strings
 
 //question 10: Identify the invalid variable name
-//A.$amount
-//B.homeTown
-//C.is-Eligible
-//D._score
 //Answer-C:is-Eligible
 //Reason: A variable name cannot contain a hyphen.
 
 //question 11: Identify the Data type
-//let graduationYear = "2027";
+let graduationYear = "2027";
 //Answer: String
 //Reason: 2027 is written inside double quotes,so it is a string and not a number.
 
 
 //section 2: Type Conversion
 //question 1
-console.log("20" + 5 + 3); //ouput: 2053 //
+console.log("20" + 5 + 3); //ouput: 2053 
 console.log(4 + "6" + 2);  //output: 462
 console.log("8" + 2 + "2"); //output: 822
 console.log("7" + 2 + 3); //output: 723
