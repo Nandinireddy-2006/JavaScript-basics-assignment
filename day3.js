@@ -28,7 +28,7 @@ if (number%2 === 0) {
     console.log("The number is odd");
 }
 
-//question 4
+//question 4 
 let ch="@";
 if ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) {
     console.log(ch + " is an alphabet");
