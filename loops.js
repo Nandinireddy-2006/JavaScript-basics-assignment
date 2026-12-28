@@ -137,3 +137,15 @@ for(let i=0;i<5;i++){
   console.log(i);
 }
 console.log(i);
+//output: 0 1 2 3 4 
+//Reference error: i is not identified
+//Explanation:"let" has block scope,it means the variable "i" is available only inside the block where it is declared.Here, "i" cannot be accessed outside the block   
+
+//task 4:
+for(var i=0;i<5;i++){
+    console.log(i);
+}
+console.log(i);
+//output: 0 1 2 3 4 5
+//explanation:in task 3-we use let and in task 4-we use var."var" is function-scoped,not block-scped
+//the loop stops when i<5 becomes false at that point,i is 5.Since var allows access outside the loop,the last console.log(i) prints 5
