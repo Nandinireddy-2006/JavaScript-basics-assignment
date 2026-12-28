@@ -12,7 +12,7 @@ console.log("Has laptop: "+hasLaptop);
 console.log("Attendance percentage is: "+attendancePercentage);
 
 //question 2
-let city = "Delhi"; //javascript was removed from the beginning and Delhi was written inside codes
+let city = "Delhi"; //javascript was removed from the beginning and Delhi was written inside codes 
 let graduationYear = "2027"; 
 let isHosteller = true;  //TRUE was changed to true
 let cgpa = 8.5;
